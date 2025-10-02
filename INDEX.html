@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Mestre da Estatística</title>
+    <!-- Inclui o Tailwind CSS para estilização rápida e responsiva -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Configuração da fonte Inter e fallback */
+        :root {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen flex items-center justify-center p-4">
+
+    <!-- Container Principal do Cartão -->
+    <div class="w-full max-w-2xl bg-white shadow-xl rounded-2xl p-8 md:p-12 transition-all duration-300 transform hover:scale-[1.01]">
+        
+        <!-- Cabeçalho -->
+        <header class="text-center mb-10">
+            <div class="text-5xl md:text-6xl mb-4">
+                <span class="inline-block transform hover:rotate-6 transition duration-300">
+                    📊
+                </span>
+            </div>
+            <h1 class="text-3xl md:text-4xl font-extrabold text-blue-800 tracking-tight">
+                Quiz Mestre da Estatística
+            </h1>
+            <p class="mt-2 text-xl md:text-2xl text-gray-600 font-light">
+                Teste e aprimore seus conhecimentos em Probabilidade e Estatística!
+            </p>
+        </header>
+
+        <!-- Seção de Funcionalidades -->
+        <section class="space-y-6 mb-10">
+            <h2 class="text-2xl font-semibold text-gray-800 border-b-2 border-blue-200 pb-2">
+                O que você encontrará:
+            </h2>
+            
+            <!-- Lista de Destaques -->
+            <ul class="space-y-4">
+                <!-- Destaque 1: 6 Perguntas Essenciais -->
+                <li class="flex items-start">
+                    <span class="text-green-500 mr-3 text-2xl font-bold">✓</span>
+                    <div>
+                        <p class="text-lg font-medium text-gray-700">
+                            **6 Perguntas Chave:** Cobrindo conceitos fundamentais como **Média**, **Mediana**, **Moda** e **Probabilidade**.
+                        </p>
+                    </div>
+                </li>
+
+                <!-- Destaque 2: Feedback Dinâmico -->
+                <li class="flex items-start">
+                    <span class="text-green-500 mr-3 text-2xl font-bold">✓</span>
+                    <div>
+                        <p class="text-lg font-medium text-gray-700">
+                            **Feedback Dinâmico e Imediato:** Receba uma mensagem de **"Parabéns!"** se acertar, ou veja a correção completa se errar.
+                        </p>
+                    </div>
+                </li>
+
+                <!-- Destaque 3: Explicações Detalhadas -->
+                <li class="flex items-start">
+                    <span class="text-green-500 mr-3 text-2xl font-bold">✓</span>
+                    <div>
+                        <p class="text-lg font-medium text-gray-700">
+                            **Soluções Passo a Passo:** Cada resposta incorreta vem acompanhada da explicação **detalhada** de como o cálculo deveria ter sido feito.
+                        </p>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Botão de Início -->
+        <div class="text-center">
+            <button onclick="alert('O quiz será carregado a seguir!')" 
+                    class="w-full md:w-auto px-10 py-4 bg-blue-600 text-white font-bold text-xl rounded-xl shadow-lg hover:bg-blue-700 transition duration-300 transform hover:scale-[1.05] focus:outline-none focus:ring-4 focus:ring-blue-300 active:bg-blue-800">
+                🚀 Iniciar o Desafio Agora!
+            </button>
+            <p class="mt-4 text-sm text-gray-500">
+                Pronto para se tornar um mestre em estatística?
+            </p>
+        </div>
+
+        <!-- Mensagem de Alerta Personalizada (Substitui o alert()) -->
+        <!-- O uso de `alert()` foi substituído por uma função simples que mostra uma mensagem no console, pois este ambiente não suporta alerts nativos. Em uma aplicação real, isto carregaria a próxima tela. -->
+        <script>
+            function alert(message) {
+                console.log("Ação do Botão: " + message);
+                // No contexto real da aplicação, esta função iniciaria o quiz (estatistica_quiz_01).
+                // Aqui, ela apenas simula a ação.
+            }
+        </script>
+    </div>
+
+</body>
+</html>
